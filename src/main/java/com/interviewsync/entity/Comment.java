@@ -34,4 +34,5 @@ public class Comment {
 	private User commentedBy; // One User can leave many Comments across various solutions.
 
 	private LocalDateTime createdAt = LocalDateTime.now();
+	private boolean deleted=false;
 }
